@@ -18,7 +18,7 @@ let package = Package(
         // Dependencies declare other packages that this package depends on.
         .package(
             url: "https://github.com/blueseasx/BlueSeaSDK-Swift-Package.git",
-            exact: "1.9.1"
+            exact: "1.10.1"
         ),
         .package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git", from: "15.12.0")
     ],
@@ -35,8 +35,8 @@ let package = Package(
             ),
             .binaryTarget(
                 name: "BlueSeaTradPlusAdapter",
-                url: "https://sdk.cdn.blueseasx.com/ios/V1.9.1/2026101000/adapter-V1.9.1.0/BlueSeaTradPlusAdapter.xcframework.zip",
-                checksum: "ec956937ea52452804273408e9ee168fb4f581bca8442007be029f7463809945"
+                url: "https://sdk.cdn.blueseasx.com/ios/V1.10.1/adapter-V1.10.1.0/BlueSeaTradPlusAdapter.xcframework.zip",
+                checksum: "edae963db22b839c317d89833ca4a9612436ca53be5b5f394a18309b94e373c2"
             ),
         ]
 )
